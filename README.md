@@ -1,8 +1,6 @@
 # SAME-Complementary-eLearning-platform
 
-**SDG Goal:** Quality Education (Goal #4)
-
-**Product:** A supplementary online learning platform designed for high school students that leverages VR/AR/Interactive technologies
+**About the platform:** A supplementary online learning platform designed for high school students that leverages VR/AR/Interactive technologies
 
 Our vision is to create an online learning platform that harnesses the power of Virtual and Augmented Reality (VR/AR) combined with Artificial Intelligence (AI) to revolutionize education. Our platform is designed to provide school students with immersive and playful learning experiences, allowing them to gain hands-on experience and a deeper understanding of various subjects. Whether it's conducting biology lab experiments, delving into coding challenges, or exploring other topics, our platform offers a diverse range of features, programs, and activities tailored to each subject's unique requirements.
 
